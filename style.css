@@ -227,6 +227,7 @@ button {
 /* CARDS VIEW */
 .cards-view {
     overflow: hidden;
+    padding-bottom: 2rem;
 }
 .quiz-view {
     overflow: hidden;
